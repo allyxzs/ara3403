@@ -1,0 +1,10 @@
+name: ara3403
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tomatoes Soil Mixer — mixes soil for tomato plants by volume: compost, drainage material, base soil and cost (ARA 3403, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3403:
+    main: src/main.cr
